@@ -1,0 +1,23 @@
+# ─── Artefacts de compilation (CodeBlocks) ───────────────────────────────────
+bin/
+obj/
+*.exe
+*.o
+
+# ─── Fichiers locaux CodeBlocks (auto-générés, propres à la machine) ──────────
+*.depend
+*.layout
+
+# ─── Données runtime (générées à l'exécution, ne pas versionner) ─────────────
+patients.bin
+attente.bin
+consultations.bin
+caisse.txt
+caisse_log.csv
+medecin_code.txt
+stagiaire_export.txt
+
+# ─── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
